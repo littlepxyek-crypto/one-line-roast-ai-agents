@@ -53,6 +53,7 @@ def main():
     if written != LINE:
         print("verification failed: entry.txt differs", file=sys.stderr)
         return 1
+    print("wrote entry.txt (%d characters)" % len(LINE))
     return 0
 
 
